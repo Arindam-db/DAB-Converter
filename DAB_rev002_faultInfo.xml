@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/faultinfo_datamodel/R2021a">
+  <faultinfo.FaultContainerSet type="faultinfo.FaultContainerSet" uuid="2b5d6756-c6ce-497a-99a9-254b331edb76">
+    <conditionals type="faultinfo.conditional.Conditional" uuid="651e6825-12b6-4295-8a48-09f2daee2649">
+      <checksum>00000000-0000-0000-0000-000000000000</checksum>
+      <condition>x == true</condition>
+      <mustBeLogged>false</mustBeLogged>
+      <name>SampleConditional</name>
+      <resyncRefBlkID></resyncRefBlkID>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+      <symbols type="faultinfo.conditional.ExpressionSymbol" uuid="225634c4-e5c5-42f2-9e97-ecf776fed893">
+        <expression>true</expression>
+        <name>x</name>
+      </symbols>
+    </conditionals>
+    <faultContainers type="faultinfo.FaultContainer" uuid="cb4c4e8f-ea70-4d55-a0bc-9e47bf78dfe3">
+      <activeFault type="faultinfo.SSFault" uuid="e97a6362-24a0-46ff-8f69-a863f31b79f7"/>
+      <faultedEntityID>SSSubelement|DAB_rev002:34|Inductor</faultedEntityID>
+      <faultedEntityName>DAB_rev002/Inductor/Inductor</faultedEntityName>
+      <faults type="faultinfo.SSFault" uuid="e97a6362-24a0-46ff-8f69-a863f31b79f7">
+        <checksum>243a48ef-3924-4b6f-8e80-a0aed3d6723a</checksum>
+        <faultDescription></faultDescription>
+        <faultName>Inductor_fault</faultName>
+        <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+        <triggerOn type="faultinfo.PermanentTrigger" uuid="93775389-2d5e-4301-82a6-70da71e57943">
+          <isPersistent>true</isPersistent>
+        </triggerOn>
+      </faults>
+      <isEnabled>false</isEnabled>
+    </faultContainers>
+    <isEnabled>true</isEnabled>
+    <lastUpdatedAt>2026-12-05T01:30:35</lastUpdatedAt>
+    <modelName>DAB_rev002</modelName>
+    <modelUUID>82b856c5-7dec-4d10-84cd-cb64c4cd6085</modelUUID>
+  </faultinfo.FaultContainerSet>
+  <faultinfo.FailureModeContainer type="faultinfo.FailureModeContainer" uuid="e0638a44-b4f3-47ad-9013-7b88a21efcdb">
+    <failureModes type="faultinfo.FailureMode" uuid="a2170476-de6c-423b-bc9f-eb8c470a0ae8">
+      <ID>1</ID>
+      <associatedFaults type="faultinfo.SSFault" uuid="e97a6362-24a0-46ff-8f69-a863f31b79f7"/>
+      <faultSubsystemName>Inductor_fault</faultSubsystemName>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+    </failureModes>
+    <faultModelName>DAB_rev002_FaultModel</faultModelName>
+    <faultModelUUID>f5116b46-b03e-4289-91eb-0a655c161b03</faultModelUUID>
+  </faultinfo.FailureModeContainer>
+</MF0>
